@@ -22,6 +22,6 @@ Open `index.html` with Live Server in VS Code, or serve the folder with any stat
 
 **Muhammad Rahim Siddiqui** - MERN Stack Developer, Hyderabad, Pakistan
 
-- Portfolio: https://portfolio-lsu49am5q-raheem-siddiqui-576s-projects.vercel.app/
-- LinkedIn: https://www.linkedin.com/in/muhammad-rahim-siddiqui-4a539a3a0/
+- Portfolio: https://dev-portfolio-576.netlify.app/
+- LinkedIn: https://www.linkedin.com/in/muhammad-rahim-siddiqui/
 - GitHub: https://github.com/MUHAMMAD-RAHIM-SIDDIQUI
